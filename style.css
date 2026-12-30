@@ -514,43 +514,6 @@ button.next {
 }
 
 
-/* =========================
-   LOGO ANIMATION
-========================= */
-
-.logo-puzzle {
-  position: relative;
-  width: 300px;
-  margin: 3rem auto;
-  cursor: pointer;
-  animation: idleBounce 3s ease-in-out infinite;
-}
-
-.logo-puzzle img {
-  width: 100%;
-  display: block;
-}
-
-.puzzle-piece {
-  position: absolute;
-  width: 75px;
-  height: 75px;
-  background-size: 300px 300px;
-  background-repeat: no-repeat;
-  opacity: 1;
-  transition: transform 0.8s ease, opacity 0.8s ease;
-}
-
-@keyframes idleBounce {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-8px);
-  }
-}
 
 .jump-title {
   animation: jump 0.8s ease-out 1;
